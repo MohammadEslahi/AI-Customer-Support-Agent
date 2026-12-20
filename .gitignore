@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+support.db
+support.db-journal
+checkpoints.db
+checkpoints.db-journal
+chroma_db/
+.venv/
+venv/
+checkpoints.db-wal
+checkpoints.db-shm

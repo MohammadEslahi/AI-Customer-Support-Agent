@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+langchain-groq
+langchain-core
+langgraph
+langgraph-checkpoint-sqlite
+langchain-huggingface
+langchain-chroma
+sentence-transformers
